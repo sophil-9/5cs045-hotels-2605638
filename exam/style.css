@@ -1,0 +1,18 @@
+table, td {
+    border: 1px solid;
+    padding: 4px;
+    margin: 4px;
+}
+table {
+    background: white;
+}
+h1 {
+    display: flex;
+    text-decoration-color: blue;
+}
+body {
+    background: lightblue;
+}
+a {
+    text-decoration-line: none;
+}
